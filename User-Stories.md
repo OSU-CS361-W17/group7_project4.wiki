@@ -5,7 +5,7 @@
     * The computer must adhere to the player rules of Battleship. The computer cannot "cheat" by seeing the location of the player's board or ships.
   * **Confirmation:** 
     * There is a UI feature that allows the user to select the difficulty.
-    * On easy mode, the AI place ships in static locations.
+    * On easy mode, the AI places ships in static locations.
     * On easy mode, the AI follows a firing pattern that could result in winning the game.
     * On hard mode, the AI places ships in random locations.
     * On hard mode, after the AI hits a ship, it will fire at adjacent locations intelligently until the ship is sunk.
