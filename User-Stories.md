@@ -10,3 +10,5 @@
     * On hard mode, the AI places ships in random locations.
     * On hard mode, after the AI hits a ship, it will fire at adjacent locations intelligently until the ship is sunk.
     * On hard mode, after the AI has sunk all ships it has hit, it will fire randomly (as if in easy mode).
+
+-----
