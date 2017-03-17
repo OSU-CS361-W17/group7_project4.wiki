@@ -17,6 +17,6 @@
 * **Conversation:** 
     * The option should apply to the AI as well as the Player.
     * We should be able to fire again for each consecutive hit.
-  * **Confirmation:** 
+* **Confirmation:** 
     * The feature is handled in updateShot() method. The method returns when the player lands a shot, thus ending the method before the AI can fire. The AI firing is set in a do-while loop, finding new coordinates and firing again should a shot land.
     * 
