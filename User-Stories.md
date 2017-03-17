@@ -1,7 +1,7 @@
 1. **Card:** As a player, I want to be able to choose the AI's difficulty, so that it isn't as easy to beat the computer.
   * **Conversation:** 
-    * In easy mode, our AI will fire randomly while ignoring already-shot locations until the game is over.
-    * Should the user be able to toggle the difficulty mid-game?
+    * In easy mode, our AI will fire from top-to-bottom, left-to-right across the entire board until the game is over.
+    * Should the user be able to toggle the difficulty mid-game? Or should a new game be required?
     * The computer must adhere to the player rules of Battleship. The computer cannot "cheat" by seeing the location of the player's board or ships.
   * **Confirmation:** 
     * There is a UI feature that allows the user to select the difficulty.
