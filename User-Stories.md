@@ -12,3 +12,11 @@
     * On hard mode, after the AI has sunk all ships it has hit, it will fire randomly (as if in easy mode).
 
 -----
+
+2. **Card:** As a player, I want to be able to fire a second time after hitting so that the game isn't entirely based on luck.
+* **Conversation:** 
+    * The option should apply to the AI as well as the Player.
+    * We should be able to fire again for each consecutive hit.
+  * **Confirmation:** 
+    * The feature is handled in updateShot() method. The method returns when the player lands a shot, thus ending the method before the AI can fire. The AI firing is set in a do-while loop, finding new coordinates and firing again should a shot land.
+    * 
