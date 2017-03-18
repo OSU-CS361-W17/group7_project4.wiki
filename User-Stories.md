@@ -23,7 +23,7 @@
 
 -----
 
-2. **Card:** As a Developer, I want Easy mode to be significantly easier so that players new to battleship or video games have the opportunity to understand the game in a relaxed environment.
+3. **Card:** As a Developer, I want Easy mode to be significantly easier so that players new to battleship or video games have the opportunity to understand the game in a relaxed environment.
 * **Conversation:** 
     * Easy Mode should have a simple, inefficient pattern
     * Easy Mode should be slow enough for User to take their time with learning the game
